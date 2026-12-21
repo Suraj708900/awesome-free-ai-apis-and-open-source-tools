@@ -308,6 +308,7 @@ More detail: [LLM training, gateways & evals on AIUseFlow](https://aiuseflow.com
 - [Ragas](https://github.com/vibrantlabsai/ragas) - Evaluation toolkit for RAG and LLM apps (faithfulness, relevance, etc.) with test-set generation. `Apache-2.0` · ★ 16.0k · [AIUseFlow](https://aiuseflow.com/open-source/llm-ops/?utm_source=github&utm_medium=awesome-list#ragas)
 - [Axolotl](https://github.com/axolotl-ai-cloud/axolotl) - Config-driven tool for fine-tuning and post-training open LLMs. `Apache-2.0` · ★ 12.6k · [AIUseFlow](https://aiuseflow.com/open-source/llm-ops/?utm_source=github&utm_medium=awesome-list#axolotl)
 - [Laminar](https://github.com/lmnr-ai/lmnr) - Open-source tracing, evals and observability platform built for AI agents. `Apache-2.0` · ★ 3.4k · [AIUseFlow](https://aiuseflow.com/open-source/llm-ops/?utm_source=github&utm_medium=awesome-list#lmnr)
+- [ai-panel](https://github.com/ai-dashboad/ai-panel) - MIT-licensed, self-hosted AI API gateway and token relay in Go (Kratos) and React, with OpenAI and Anthropic compatibility, key-pool failover, rate limits, and prepaid usage billing. `MIT` · ★ 55
 
 ### Self-hosted apps & SaaS alternatives
 
